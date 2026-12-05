@@ -540,8 +540,17 @@ ul[role="list"], ol[role="list"] { list-style: none; padding: 0; }
 .facade figcaption {
   position: absolute; left: 1rem; bottom: 1rem;
   font: 700 1.4rem/1 var(--font-hand);
-  background: var(--paper); border: 2px solid var(--ink); border-radius: 10px; padding: .15em .5em .2em;
 }
+.facade-link {
+  display: inline-flex; align-items: center; min-height: 44px;
+  color: var(--ink); text-decoration: none;
+  background: var(--paper); border: 2px solid var(--ink); border-radius: 10px; padding: .15em .6em .2em;
+  box-shadow: 3px 3px 0 var(--ink);
+  transition: translate .18s ease, box-shadow .18s ease, background-color .18s ease;
+}
+.facade-link:hover { translate: -2px -2px; box-shadow: 5px 5px 0 var(--ink); background: var(--orange, #F69C0A); }
+.facade-link:active { translate: 1px 1px; box-shadow: 1px 1px 0 var(--ink); }
+.facade-link:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 .map {
   border: var(--line) solid var(--ink); border-radius: var(--radius); overflow: hidden;
   box-shadow: 6px 6px 0 var(--ink); aspect-ratio: 16 / 10; background: var(--cream);
